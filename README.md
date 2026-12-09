@@ -14,8 +14,6 @@
 ![Linux](https://img.shields.io/badge/Linux-1a1b26?logo=linux&logoColor=e0af68)
 ![Neovim](https://img.shields.io/badge/Neovim-1a1b26?logo=neovim&logoColor=9ece6a)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/alvaro-gonzalo-prieto/)
-
 </div>
 
 ```text
