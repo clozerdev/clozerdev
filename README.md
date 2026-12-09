@@ -17,7 +17,7 @@
 </div>
 
 ```text
-clozerdev@thinkpad:~$ ./profile
+clozerdev@system:~$ ./profile
 
 [ OK ] Embedded systems developer since July 2023
 [ OK ] Computer Engineering student
